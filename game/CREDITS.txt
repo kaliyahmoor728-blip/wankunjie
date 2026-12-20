@@ -1,0 +1,27 @@
+万鲲劫 • Audio credits / 声音素材授权
+
+音乐 Music — PeriTune (Sei Mutsuki)
+Wuxia2 / Wuxia2 Guzheng Pipa
+https://peritune.com/blog/2018/10/13/wuxia2/
+Original MP3 versions published October 2018. Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+https://peritune.com/about/
+explore.mp3 古筝琵琶版 / battle.mp3 管弦版
+Modifications: excerpts of 110 seconds, fade-in/out, mono conversion, volume normalization and MP3 re-encoding. Game switches and loops the tracks. No endorsement implied.
+两首均取原作者 2018 年发布的 MP3，截取、淡入淡出、单声道、响度处理及转码，游戏内循环及交叉淡化。再分发请保留署名、原始来源、许可和变更说明。
+
+音效 Effects — Freesound CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Downloaded from the public high quality previews of the following sounds. Converted to mono MP3, normalized, some shortened or pitch-shifted in game.
+water   colorsCrimsonTears — Underwater https://freesound.org/people/colorsCrimsonTears/sounds/547522/
+roar    colorsCrimsonTears — Monster roar https://freesound.org/people/colorsCrimsonTears/sounds/537883/
+level   colorsCrimsonTears — rpgPowerup https://freesound.org/people/colorsCrimsonTears/sounds/577965/
+crit    colorsCrimsonTears — Slash - Rpg https://freesound.org/people/colorsCrimsonTears/sounds/580307/
+eat     Breviceps — Horror / Zombie - Biting on bones https://freesound.org/people/Breviceps/sounds/445987/
+slash   qubodup — Slash https://freesound.org/people/qubodup/sounds/442903/
+hurt    qubodup — Dragon Hurt https://freesound.org/people/qubodup/sounds/442966/
+morph   qubodup — Magic Wand Glitter https://freesound.org/people/qubodup/sounds/211624/
+dash    Jofae — Swing Woosh https://freesound.org/people/Jofae/sounds/389590/
+loot    Assetsmith — Healing Spell Chime https://freesound.org/people/Assetsmith/sounds/876169/
+click   Assetsmith — Inventory UI Click https://freesound.org/people/Assetsmith/sounds/876170/
+These licenses apply to the named audio only.
